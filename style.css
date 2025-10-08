@@ -1,0 +1,36 @@
+body{
+    background-color: gray;
+    font-family: 'Courier New', Courier, monospace;
+}
+h1{
+    text-align: center;
+}
+
+.links{
+    font-size: large;
+    font-weight: 700;
+    font-style: italic;
+}
+.spaghetti img{
+width: 150px;
+height: auto;
+display: block;
+margin-top: 5px;
+}
+
+.spaghetti{
+    width: 150px;
+    height: auto;
+}
+
+ul{
+    border-bottom: 2px solid blue;
+    padding-bottom: 5px;
+}
+p{
+    padding-bottom: 5px;
+}
+
+ol{
+    max-width: 50%;
+}
